@@ -1,0 +1,86 @@
+[
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-brand-dark.jpg",
+    "templateId": "abtc-brand-dark",
+    "regionsRemoved": 1,
+    "qualityAssessment": "acceptable",
+    "processingTimeMs": 138
+  },
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-hiring.jpg",
+    "templateId": "abtc-hiring",
+    "regionsRemoved": 1,
+    "qualityAssessment": "clean",
+    "processingTimeMs": 326
+  },
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-recycling-vision.jpg",
+    "templateId": "abtc-recycling-vision",
+    "regionsRemoved": 1,
+    "qualityAssessment": "clean",
+    "processingTimeMs": 194
+  },
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-ref-02.png",
+    "templateId": "abtc-ref-02",
+    "regionsRemoved": 1,
+    "qualityAssessment": "acceptable",
+    "processingTimeMs": 404
+  },
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-ref-05.png",
+    "templateId": "abtc-ref-05",
+    "regionsRemoved": 1,
+    "qualityAssessment": "artifacts_visible",
+    "processingTimeMs": 411
+  },
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-ref-07.png",
+    "templateId": "abtc-ref-07",
+    "regionsRemoved": 1,
+    "qualityAssessment": "artifacts_visible",
+    "processingTimeMs": 246
+  },
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-ref-11.png",
+    "templateId": "abtc-ref-11",
+    "regionsRemoved": 1,
+    "qualityAssessment": "acceptable",
+    "processingTimeMs": 412
+  },
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-ref-12.png",
+    "templateId": "abtc-ref-12",
+    "regionsRemoved": 1,
+    "qualityAssessment": "acceptable",
+    "processingTimeMs": 126
+  },
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-ref-13.png",
+    "templateId": "abtc-ref-13",
+    "regionsRemoved": 1,
+    "qualityAssessment": "clean",
+    "processingTimeMs": 81
+  },
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-ref-14.png",
+    "templateId": "abtc-ref-14",
+    "regionsRemoved": 1,
+    "qualityAssessment": "clean",
+    "processingTimeMs": 126
+  },
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-social-congrats.png",
+    "templateId": "abtc-social-congrats",
+    "regionsRemoved": 1,
+    "qualityAssessment": "clean",
+    "processingTimeMs": 342
+  },
+  {
+    "cleanImagePath": "/Users/work/ABAT Generator/assets/cleaned/abtc-social-presidential.png",
+    "templateId": "abtc-social-presidential",
+    "regionsRemoved": 1,
+    "qualityAssessment": "clean",
+    "processingTimeMs": 370
+  }
+]

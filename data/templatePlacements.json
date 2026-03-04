@@ -1,0 +1,566 @@
+[
+  {
+    "templateId": "abtc-brand-dark",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 190,
+        "y": 185,
+        "width": 590,
+        "height": 436
+      },
+      "relativePosition": {
+        "xPercent": 16.1,
+        "yPercent": 28.4,
+        "widthPercent": 50.1,
+        "heightPercent": 67
+      },
+      "detectedText": "American\nBattery\nTechnology\nCompany",
+      "estimatedFontSize": 109,
+      "estimatedAlignment": "center",
+      "backgroundBehindText": {
+        "dominantColor": "#062e43",
+        "complexity": "medium",
+        "averageBrightness": 37
+      },
+      "textColor": {
+        "dominant": "#eff2f3",
+        "isLight": true
+      }
+    },
+    "overlay": {
+      "type": "solid",
+      "color": "#062e43",
+      "opacity": 0.92,
+      "borderRadius": 8,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 72,
+      "fontWeight": "bold",
+      "color": "#FFFFFF",
+      "lineHeight": 1.3,
+      "textAlign": "center",
+      "maxLines": 4,
+      "textShadow": "0 1px 3px rgba(0,0,0,0.5)"
+    }
+  },
+  {
+    "templateId": "abtc-hiring",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 0,
+        "y": 298,
+        "width": 1179,
+        "height": 811
+      },
+      "relativePosition": {
+        "xPercent": 0,
+        "yPercent": 25.6,
+        "widthPercent": 100,
+        "heightPercent": 69.6
+      },
+      "detectedText": "Now Hiring\n—_—",
+      "estimatedFontSize": 406,
+      "estimatedAlignment": "center",
+      "backgroundBehindText": {
+        "dominantColor": "#ffffff",
+        "complexity": "simple",
+        "averageBrightness": 255
+      },
+      "textColor": {
+        "dominant": "#135871",
+        "isLight": false
+      }
+    },
+    "overlay": {
+      "type": "solid",
+      "color": "#ffffff",
+      "opacity": 1,
+      "borderRadius": 0,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 72,
+      "fontWeight": "bold",
+      "color": "#1a1a1a",
+      "lineHeight": 1.3,
+      "textAlign": "center",
+      "maxLines": 8,
+      "textShadow": "0 1px 2px rgba(255,255,255,0.3)"
+    }
+  },
+  {
+    "templateId": "abtc-recycling-vision",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 27,
+        "y": 53,
+        "width": 656,
+        "height": 950
+      },
+      "relativePosition": {
+        "xPercent": 4,
+        "yPercent": 5.2,
+        "widthPercent": 96,
+        "heightPercent": 92.8
+      },
+      "detectedText": "=\nA vision for lithium-ion battery\nrecycling in the US\ni\n¥ q\n\nAmerican Battery Technology Company takes another\nstep toward a combustion-free future by securing a $2m\ncontract for a lithium-ion battery recycling commercial\ndemonstration.",
+      "estimatedFontSize": 106,
+      "estimatedAlignment": "center",
+      "backgroundBehindText": {
+        "dominantColor": "#2f4f52",
+        "complexity": "simple",
+        "averageBrightness": 70
+      },
+      "textColor": {
+        "dominant": "#cfd2d0",
+        "isLight": true
+      }
+    },
+    "overlay": {
+      "type": "solid",
+      "color": "#2f4f52",
+      "opacity": 1,
+      "borderRadius": 0,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 72,
+      "fontWeight": "bold",
+      "color": "#FFFFFF",
+      "lineHeight": 1.3,
+      "textAlign": "center",
+      "maxLines": 9,
+      "textShadow": "0 1px 3px rgba(0,0,0,0.5)"
+    }
+  },
+  {
+    "templateId": "abtc-ref-02",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 374,
+        "y": 0,
+        "width": 1381,
+        "height": 798
+      },
+      "relativePosition": {
+        "xPercent": 16.8,
+        "yPercent": 0,
+        "widthPercent": 62.2,
+        "heightPercent": 100
+      },
+      "detectedText": "0\n-lon Battery Recyc HAC\ny ( p\n\n= \\ J |",
+      "estimatedFontSize": 200,
+      "estimatedAlignment": "center",
+      "backgroundBehindText": {
+        "dominantColor": "#c2a885",
+        "complexity": "medium",
+        "averageBrightness": 172
+      },
+      "textColor": {
+        "dominant": "#18181a",
+        "isLight": false
+      }
+    },
+    "overlay": {
+      "type": "solid",
+      "color": "#c2a885",
+      "opacity": 0.92,
+      "borderRadius": 8,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 72,
+      "fontWeight": "bold",
+      "color": "#1a1a1a",
+      "lineHeight": 1.3,
+      "textAlign": "center",
+      "maxLines": 8,
+      "textShadow": "0 1px 2px rgba(255,255,255,0.3)"
+    }
+  },
+  {
+    "templateId": "abtc-ref-05",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 0,
+        "y": 1,
+        "width": 1970,
+        "height": 845
+      },
+      "relativePosition": {
+        "xPercent": 0,
+        "yPercent": 0.1,
+        "widthPercent": 90.3,
+        "heightPercent": 86.6
+      },
+      "detectedText": "Our In-House, Pioneered Recycling Process\n\n« Separates and recovers critical materials from end-of-life batteries and eliminates\nwaste from the battery recycling process and conserves natural resources.\n\n« Utilizes a two part process which includes automated mechanical,\ndemanufacturing process and an advanced hydrometallurgy chemical process.\n\n« Excludes the need for a heat-based operation. Heat-based (pyro) processes, used\nby numerous companies, emit various greenhouse gases to extract critical\nmetals.\n\n« Uses a self-contained water treatment process. At the end of the process, water 4\nwill be cleaner than when it enters the facility. »\n\n« Is highly streamlined and efficient with potential to process materials in less than ¥\nthree hours.\n\n« Has recovery rates of greater than 90%.\n\n« Captures battery grade, cathode material with no degradation.",
+      "estimatedFontSize": 60,
+      "estimatedAlignment": "center",
+      "backgroundBehindText": {
+        "dominantColor": "#dad6e3",
+        "complexity": "complex",
+        "averageBrightness": 217
+      },
+      "textColor": {
+        "dominant": "#524078",
+        "isLight": false
+      }
+    },
+    "overlay": {
+      "type": "blur",
+      "color": "#dad6e3",
+      "opacity": 0.85,
+      "borderRadius": 12,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 60,
+      "fontWeight": "bold",
+      "color": "#1a1a1a",
+      "lineHeight": 1.3,
+      "textAlign": "center",
+      "maxLines": 10,
+      "textShadow": "0 1px 2px rgba(255,255,255,0.3)"
+    }
+  },
+  {
+    "templateId": "abtc-ref-07",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 0,
+        "y": 108,
+        "width": 2052,
+        "height": 497
+      },
+      "relativePosition": {
+        "xPercent": 0,
+        "yPercent": 16.4,
+        "widthPercent": 100,
+        "heightPercent": 75.7
+      },
+      "detectedText": "“The traditional definition of sustainability is meeting the needs of today without compromising\nthe needs of tomorrow. Really nothing is single-use. On an elemental basis, nothing is really\nconsumed in the way we use things. And having that mindset from the beginning instead of an\nafterthought is what | would change about our industry.” i + « -\n~Ryan Melsert, CEO, CTO J aie a LR i\nA) xX Ey . Jy ; ps . &- E\n4 FALE =\n~ PAR i NE LL\nary 3 ae 3 Be, 3\na ! REE - . : L]",
+      "estimatedFontSize": 50,
+      "estimatedAlignment": "center",
+      "backgroundBehindText": {
+        "dominantColor": "#dfdfdf",
+        "complexity": "complex",
+        "averageBrightness": 223
+      },
+      "textColor": {
+        "dominant": "#9ba3a9",
+        "isLight": true
+      }
+    },
+    "overlay": {
+      "type": "blur",
+      "color": "#dfdfdf",
+      "opacity": 0.85,
+      "borderRadius": 12,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 50,
+      "fontWeight": "bold",
+      "color": "#1a1a1a",
+      "lineHeight": 1.3,
+      "textAlign": "center",
+      "maxLines": 7,
+      "textShadow": "0 1px 2px rgba(255,255,255,0.3)"
+    }
+  },
+  {
+    "templateId": "abtc-ref-11",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 0,
+        "y": 187,
+        "width": 2342,
+        "height": 849
+      },
+      "relativePosition": {
+        "xPercent": 0,
+        "yPercent": 17.6,
+        "widthPercent": 100,
+        "heightPercent": 79.8
+      },
+      "detectedText": "We believe that our employees are the most important resource at ABTC. Working for ABTC is more than just a\npaycheck. We are a team of top-notch talent that is passionate about helping the company grow, embrace change and\n‘leave things better than they found them.\nEERE O40 A\nJaf il\nooo 0\nEmployee Benefits Time Off and Flexible Work Vibrant Work Culture Start of Something Big\nOur current benefit packages include Schedules We are an eclectic team with diverse We are looking for talent to help us grow\nMedical, Vision, and Dental, and options for PTO, 10 paid holidays, maternity and expertise, backgrounds and life experiences. ABTC and be a part of helping create a\nLife Insurance and 401(k) programs. paternity leave, flexible work schedules. We embrace differences and believe they responsible, sustainable battery metals\ndrive our company culture of curiosity, supply chain.\ninnovation, and creativity. Working hard and\nplaying nice is more than just a motto to us.",
+      "estimatedFontSize": 65,
+      "estimatedAlignment": "center",
+      "backgroundBehindText": {
+        "dominantColor": "#0e5472",
+        "complexity": "medium",
+        "averageBrightness": 66
+      },
+      "textColor": {
+        "dominant": "#5e849b",
+        "isLight": false
+      }
+    },
+    "overlay": {
+      "type": "solid",
+      "color": "#0e5472",
+      "opacity": 0.92,
+      "borderRadius": 8,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 65,
+      "fontWeight": "bold",
+      "color": "#FFFFFF",
+      "lineHeight": 1.3,
+      "textAlign": "center",
+      "maxLines": 9,
+      "textShadow": "0 1px 3px rgba(0,0,0,0.5)"
+    }
+  },
+  {
+    "templateId": "abtc-ref-12",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 0,
+        "y": 20,
+        "width": 671,
+        "height": 402
+      },
+      "relativePosition": {
+        "xPercent": 0,
+        "yPercent": 3.1,
+        "widthPercent": 86,
+        "heightPercent": 63.8
+      },
+      "detectedText": "| CATEGORY |\n\nHeadline Goes Here\nAcross Two Lines\nDescription text goes here.",
+      "estimatedFontSize": 100,
+      "estimatedAlignment": "center",
+      "backgroundBehindText": {
+        "dominantColor": "#0b3c57",
+        "complexity": "medium",
+        "averageBrightness": 49
+      },
+      "textColor": {
+        "dominant": "#859eaa",
+        "isLight": true
+      }
+    },
+    "overlay": {
+      "type": "solid",
+      "color": "#0b3c57",
+      "opacity": 0.92,
+      "borderRadius": 8,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 72,
+      "fontWeight": "bold",
+      "color": "#FFFFFF",
+      "lineHeight": 1.3,
+      "textAlign": "center",
+      "maxLines": 3,
+      "textShadow": "0 1px 3px rgba(0,0,0,0.5)"
+    }
+  },
+  {
+    "templateId": "abtc-ref-13",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 0,
+        "y": 225,
+        "width": 640,
+        "height": 268
+      },
+      "relativePosition": {
+        "xPercent": 0,
+        "yPercent": 36,
+        "widthPercent": 82.4,
+        "heightPercent": 42.8
+      },
+      "detectedText": "Technical Update\nHeadline Here\nDescription text goes here.",
+      "estimatedFontSize": 89,
+      "estimatedAlignment": "center",
+      "backgroundBehindText": {
+        "dominantColor": "#0c2643",
+        "complexity": "simple",
+        "averageBrightness": 33
+      },
+      "textColor": {
+        "dominant": "#c1cbd2",
+        "isLight": true
+      }
+    },
+    "overlay": {
+      "type": "solid",
+      "color": "#0c2643",
+      "opacity": 1,
+      "borderRadius": 0,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 72,
+      "fontWeight": "bold",
+      "color": "#FFFFFF",
+      "lineHeight": 1.3,
+      "textAlign": "center",
+      "maxLines": 2,
+      "textShadow": "0 1px 3px rgba(0,0,0,0.5)"
+    }
+  },
+  {
+    "templateId": "abtc-ref-14",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 0,
+        "y": 185,
+        "width": 608,
+        "height": 163
+      },
+      "relativePosition": {
+        "xPercent": 0,
+        "yPercent": 27.4,
+        "widthPercent": 78.4,
+        "heightPercent": 24
+      },
+      "detectedText": "Primary Resource\nDevelopment",
+      "estimatedFontSize": 81,
+      "estimatedAlignment": "left",
+      "backgroundBehindText": {
+        "dominantColor": "#d6cdc4",
+        "complexity": "simple",
+        "averageBrightness": 207
+      },
+      "textColor": {
+        "dominant": "#344a62",
+        "isLight": false
+      }
+    },
+    "overlay": {
+      "type": "solid",
+      "color": "#d6cdc4",
+      "opacity": 1,
+      "borderRadius": 0,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 72,
+      "fontWeight": "bold",
+      "color": "#1a1a1a",
+      "lineHeight": 1.3,
+      "textAlign": "left",
+      "maxLines": 1,
+      "textShadow": "0 1px 2px rgba(255,255,255,0.3)"
+    }
+  },
+  {
+    "templateId": "abtc-social-congrats",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 1536
+      },
+      "relativePosition": {
+        "xPercent": 0,
+        "yPercent": 0,
+        "widthPercent": 100,
+        "heightPercent": 100
+      },
+      "detectedText": "5] ABTC\n\n~~ =3¥ AMERICAN BATTERY\n\na Y roe COMPANY.\n\nEd\n\nCongratulations to\nCOO Andrés Meza for »\nbeing recognized as one of\nProfiles in Diversity Journal’s\n2022 “Latino Leaders >\nWorth Watching!” -",
+      "estimatedFontSize": 154,
+      "estimatedAlignment": "center",
+      "backgroundBehindText": {
+        "dominantColor": "#808080",
+        "complexity": "simple",
+        "averageBrightness": 128
+      },
+      "textColor": {
+        "dominant": "#c8c6c5",
+        "isLight": true
+      }
+    },
+    "overlay": {
+      "type": "solid",
+      "color": "#808080",
+      "opacity": 1,
+      "borderRadius": 0,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 72,
+      "fontWeight": "bold",
+      "color": "#1a1a1a",
+      "lineHeight": 1.3,
+      "textAlign": "center",
+      "maxLines": 15,
+      "textShadow": "0 1px 2px rgba(255,255,255,0.3)"
+    }
+  },
+  {
+    "templateId": "abtc-social-presidential",
+    "region": {
+      "id": "region-0",
+      "boundingBox": {
+        "x": 56,
+        "y": 0,
+        "width": 968,
+        "height": 1507
+      },
+      "relativePosition": {
+        "xPercent": 5.4,
+        "yPercent": 0,
+        "widthPercent": 94.6,
+        "heightPercent": 98.1
+      },
+      "detectedText": "iC\nVda | (\nG\n“eg r.\nTechn ious Gohan a\nAmerican Battery (i\nTechnology Company\nAccepts Presidential\nChallenge to\nSecure Domestic\nSupply of Critical\nand Strategic\nBattery Metals",
+      "estimatedFontSize": 116,
+      "estimatedAlignment": "center",
+      "backgroundBehindText": {
+        "dominantColor": "#e4e4e2",
+        "complexity": "simple",
+        "averageBrightness": 228
+      },
+      "textColor": {
+        "dominant": "#b0b5b7",
+        "isLight": true
+      }
+    },
+    "overlay": {
+      "type": "solid",
+      "color": "#e4e4e2",
+      "opacity": 1,
+      "borderRadius": 0,
+      "padding": 20
+    },
+    "newTextStyle": {
+      "fontFamily": "Inter",
+      "fontSize": 72,
+      "fontWeight": "bold",
+      "color": "#1a1a1a",
+      "lineHeight": 1.3,
+      "textAlign": "center",
+      "maxLines": 15,
+      "textShadow": "0 1px 2px rgba(255,255,255,0.3)"
+    }
+  }
+]
